@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kawsar Ahamed Nasim Portfolio Original Design</title>
+<meta name="claude:search" content="Personal portfolio of Kawsar Ahamed Nasim, a digital professional offering web and UI design, website development, admin support, data entry and social media management. Editorial layout in light green and forest green with projects, experience and contact links.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Manrope:wght@700&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;--bg:#F6F7F2;--ink:#17251F;--sage:#244D3B;--card:#fff;--line:#DCEBE0;--soft:#647169;--btn:#244D3B;--btnt:#fff;color-scheme:light;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:inherit;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.65 "DM Sans",system-ui,sans-serif}
+.wrap{max-width:1080px;margin:auto;padding:0 24px}
+h1,h2,h3,.brand{font-family:Manrope,system-ui,sans-serif;font-weight:700;line-height:1.15;letter-spacing:-.02em}
+h1{font-size:clamp(2.6rem,6.5vw,4.6rem)}
+h2{font-size:1.7rem}
+h3{font-size:1.15rem}
+p,.muted{color:var(--soft)}
+a{color:inherit;text-underline-offset:4px;text-decoration-color:var(--sage);text-decoration-thickness:2px}
+nav{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;padding-top:22px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+nav div{display:flex;flex-wrap:wrap;gap:12px 24px}
+nav a{text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:1fr 320px;gap:56px;align-items:center;padding-top:80px;padding-bottom:80px}
+.role{font-size:1.25rem;color:var(--ink);font-weight:500;margin:22px 0 10px}
+.hero .intro{max-width:34em}
+.photo img{display:block;width:100%;max-width:320px;aspect-ratio:1;object-fit:cover;border-radius:50%;background:#fff;border:1px solid var(--line)}
+.btn{display:inline-block;margin:28px 12px 0 0;padding:12px 24px;border:1px solid var(--btn);border-radius:8px;text-decoration:none;font-weight:500;transition:transform .2s,opacity .2s}
+.btn:hover{transform:translateY(-2px);opacity:.9}
+.main{background:var(--btn);color:var(--btnt)}
+section{display:grid;grid-template-columns:200px 1fr;gap:40px;padding:48px 40px;margin-top:24px;background:#fff;border:1px solid #DCEBE0;border-radius:10px}
+.row{display:grid;grid-template-columns:220px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid var(--line)}
+.row:first-child{padding-top:0}
+.cards,.skills{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{display:flex;flex-direction:column;align-items:flex-start;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:26px;transition:border-color .25s,box-shadow .25s}
+.card:hover{border-color:var(--sage);box-shadow:0 6px 18px rgba(23,37,31,.07)}
+.card a{margin-top:auto;font-weight:500}
+.skills div{border-top:1px solid var(--line);padding-top:14px}
+.skills ul{margin-top:8px;padding-left:20px;color:var(--soft)}
+footer{background:#DCEBE0;color:#17251F;margin-top:24px;padding:72px 0}
+footer h2{font-size:2.2rem}
+footer p{color:#17251F;margin-top:10px}
+footer .btn{border-color:#17251F}
+footer .main{background:#244D3B;color:#fff}
+a:focus-visible,button:focus-visible{outline:2px solid var(--sage);outline-offset:3px}
+.rest{visibility:hidden}
+.caret{display:inline-block;width:2px;height:1em;margin-right:-2px;vertical-align:-.12em;background:currentColor}
+.caret[hidden]{display:none}
+.reveal{transition:opacity .5s,transform .5s}
+.hide{opacity:0;transform:translateY(14px)}
+.hide.up{transform:translateY(-14px)}
+.top{position:fixed;right:20px;bottom:20px;margin-bottom:env(safe-area-inset-bottom,0px);width:46px;height:46px;border:1px solid var(--sage);border-radius:8px;background:var(--btn);color:var(--btnt);font-size:1.3rem;cursor:pointer;opacity:0;visibility:hidden;transition:.25s}
+.top.show{opacity:1;visibility:visible}
+@media(max-width:800px){.hero{grid-template-columns:1fr;gap:32px;padding-top:40px;padding-bottom:56px}.photo{order:-1}.photo img{width:200px}section{grid-template-columns:1fr;gap:24px;padding:32px 20px;margin-top:16px}}
+@media(max-width:600px){.row,.cards,.skills{grid-template-columns:1fr;gap:12px}.cards{gap:16px}}
+#work{background:#DCEBE0;border-color:#DCEBE0}
+#apps,body.apps .hero,body.apps main>section:not(#apps){display:none}
+body.apps #apps{display:grid}
+#pixel-shift,body.ps .hero,body.ps main>section:not(#pixel-shift){display:none}
+body.ps #pixel-shift{display:grid}
+figure{margin-top:32px}figcaption{font-weight:500;margin-bottom:10px}
+figure img{display:block;max-width:100%;max-height:560px;border:1px solid var(--line);border-radius:8px}
+h1,h2,.brand{font-family:"Playfair Display",Georgia,serif;font-weight:600;letter-spacing:0}
+.role{font-family:"Playfair Display",Georgia,serif;font-style:italic}
+nav.wrap{flex-direction:column;align-items:center;gap:14px}
+nav div{justify-content:center;gap:10px}
+nav a{padding:7px 18px;border:1.5px solid var(--sage);border-radius:8px;transition:transform .2s,background .2s,color .2s}
+nav a:hover,nav a:focus-visible{text-decoration:none;background:var(--btn);color:var(--btnt);transform:translateY(-3px)}
+nav a.brand,nav a.brand:hover,nav a.brand:focus-visible{border:0;padding:0;background:none;color:var(--ink);transform:none;font-weight:600;font-size:1.3rem}
+html.has-cursor,html.has-cursor *{cursor:none!important}
+.cursor{position:fixed;left:0;top:0;width:14px;height:14px;background:#17251F;border:1.5px solid #244D3B;border-radius:50%;pointer-events:none;z-index:100;opacity:0;will-change:transform;transition:width .25s cubic-bezier(.22,1,.36,1),height .25s cubic-bezier(.22,1,.36,1),background-color .25s cubic-bezier(.22,1,.36,1),border-color .25s cubic-bezier(.22,1,.36,1),opacity .2s cubic-bezier(.22,1,.36,1)}
+.cursor.card-on{width:28px;height:28px;background:rgba(36,77,59,.2);border-color:#17251F}
+.cursor.link-on{width:40px;height:40px;background:rgba(36,77,59,.28);border-color:#17251F}
+.cursor.press{width:10px;height:10px}
+.cursor.click{animation:pulse .45s cubic-bezier(.22,1,.36,1)}
+@keyframes pulse{from{box-shadow:0 0 0 0 rgba(36,77,59,.6)}to{box-shadow:0 0 0 22px rgba(36,77,59,0)}}
+nav.wrap{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;gap:10px;margin-top:10px;padding-top:14px;padding-bottom:14px;background:rgba(255,255,255,.45);-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);border:1px solid rgba(255,255,255,.7);border-radius:10px;box-shadow:0 4px 18px rgba(23,37,31,.08)}
+section{scroll-margin-top:140px}
+nav a.mark{display:grid;place-items:center;width:44px;height:44px;padding:0;border:1.5px solid var(--sage);border-radius:50%;background:var(--btn);color:var(--btnt);font:600 1.05rem "Playfair Display",Georgia,serif}
+nav.wrap{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;gap:12px;padding-left:14px;padding-right:14px}
+nav a.mark{justify-self:start}
+nav.wrap{max-width:760px;grid-template-columns:34px 1fr 34px;gap:8px;margin-top:8px;padding:7px 10px}
+nav a.mark{width:34px;height:34px;font-size:.85rem}
+nav div{gap:6px}
+nav div a{padding:3px 11px;font-size:.9rem}
+section{scroll-margin-top:110px}
+@media(max-width:800px){nav.wrap{margin-left:12px;margin-right:12px}}
+@media(max-width:600px){nav.wrap{grid-template-columns:34px 1fr}nav div a{padding:2px 8px;font-size:.82rem}}
+nav.wrap{display:flex;flex-direction:row;justify-content:center;max-width:1080px;margin-top:14px;padding:10px}
+nav div{gap:10px}
+.mark{position:fixed;left:16px;top:calc(env(safe-area-inset-top,0px) + 16px);z-index:40;display:grid;place-items:center;width:42px;height:42px;border:1.5px solid var(--sage);border-radius:50%;background:var(--btn);color:var(--btnt);text-decoration:none;font:600 1rem "Playfair Display",Georgia,serif}
+@media(max-width:800px){nav.wrap{margin-left:70px;margin-right:12px}}
+nav.wrap{display:grid;grid-template-columns:42px 1fr 42px;padding:8px 10px}
+nav a.mark{position:static;width:42px;height:42px;padding:0;border-radius:50%;background:var(--btn);color:var(--btnt);transform:none;font-size:1rem}
+@media(max-width:800px){nav.wrap{margin-left:12px}}
+@media(max-width:600px){nav.wrap{grid-template-columns:42px 1fr}}
+.photo img{border:1.5px solid #111;padding:6px;background:#fff}
+.hero .photo{position:relative;top:-32px}
+@media(max-width:800px){.hero .photo{top:-12px}}
+.hero .role{font-family:"DM Sans",system-ui,sans-serif;font-style:normal;font-weight:500}
+.hero h1{font-size:clamp(2.2rem,4.6vw,3.3rem)}
+.hero .role{font:600 clamp(1.4rem,3vw,1.9rem)/1.3 "Playfair Display",Georgia,serif}
+.tagline{color:var(--ink);font-weight:500;margin-bottom:14px}
+nav.wrap div{gap:10px 20px}
+@media(max-width:600px){nav.wrap div{gap:8px}}
+body.apps #apps{grid-template-columns:1fr;text-align:center;gap:24px}
+#apps .cards{grid-template-columns:repeat(2,1fr);width:100%}
+#apps .card{align-items:center}
+@media(max-width:700px){#apps .cards{grid-template-columns:1fr}}
+.back{position:fixed;left:20px;bottom:calc(env(safe-area-inset-bottom,0px) + 20px);z-index:40;display:grid;place-items:center;width:46px;height:46px;border:1px solid var(--sage);border-radius:50%;background:var(--btn);color:var(--btnt);text-decoration:none;font-size:1.3rem}
+.back[hidden]{display:none}
+.back{left:50%;transform:translateX(-50%);width:auto;height:50px;padding:0 28px;border-width:2px;border-radius:8px;font-size:1.05rem;font-weight:500;white-space:nowrap;box-shadow:0 6px 18px rgba(23,37,31,.3)}
+#p2d,body.p2 .hero,body.p2 main>section:not(#p2d){display:none}
+body.p2 #p2d{display:grid}
+/* Accent */
+:root{--accent:#244D3B}
+.btn.main,footer .main{background:var(--accent);border-color:var(--accent);color:#fff}
+</style>
+</head>
+<body>
+<nav class="wrap" id="home"><a class="mark" href="#home" aria-label="Home" onclick="scrollTo(0,0)">KN</a><div><a href="#work">Projects</a><a href="#apps">Apps</a><a href="#services">Services</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav>
+<header class="wrap hero">
+<div>
+<h1>Kawsar Ahamed Nasim</h1>
+<p class="role">Connecting Talent, Technology &amp; Digital Creativity.</p>
+<p class="tagline">Reverse Recruiting · Administrative Operations · Social Media · News &amp; Content Editing · AI-Assisted Development</p>
+
+<a class="btn main" href="#contact">Contact me</a><a class="btn" href="#work">View my projects</a>
+</div>
+<div class="photo"><img src="photo.jpg" alt="Kawsar Ahamed Nasim"></div>
+</header>
+<main class="wrap">
+<section id="pixel-shift"><h2>Pixel Shift</h2><div>
+<p>Pixel Shift is a Windows image converter that works from the right-click menu. Select an image and convert it to PDF, PNG, WebP, JPG or BMP without opening an editor first. It saves the new file beside your original, shows when the job is done and lets you open the output folder in one click. You can also open an image in the PixelShift app itself.</p>
+<figure><figcaption>1. Start with any image</figcaption><img src="ps1.jpg" alt="Start with any image" loading="lazy"></figure>
+<figure><figcaption>2. The original is a PNG file</figcaption><img src="ps2.jpg" alt="The original is a PNG file" loading="lazy"></figure>
+<figure><figcaption>3. On Windows 11, right-click and choose “Show more options”</figcaption><img src="ps3.jpg" alt="On Windows 11, right-click and choose “Show more options”" loading="lazy"></figure>
+<figure><figcaption>4. Open the PixelShift menu and pick a format</figcaption><img src="ps4.jpg" alt="Open the PixelShift menu and pick a format" loading="lazy"></figure>
+<figure><figcaption>5. The conversion finishes and is saved in the same folder</figcaption><img src="ps5.jpg" alt="The conversion finishes and is saved in the same folder" loading="lazy"></figure>
+<figure><figcaption>6. The result is a ready-to-use PDF</figcaption><img src="ps6.jpg" alt="The result is a ready-to-use PDF" loading="lazy"></figure>
+<a class="btn main" href="https://github.com/kawsar-ahamed-nasim/pixel-shift/releases/download/v1.0.0/PixelShift-Setup.exe" target="_blank" rel="noopener">Download for Windows</a><a class="btn" href="#apps">Back to apps</a>
+</div></section>
+<section id="p2d"><h2>P2D</h2><div>
+<p>P2D is a fast PDF and image converter for Windows. It turns digital PDFs, scanned PDFs and photos (PNG, JPG, WEBP, TIFF) into Word, Excel or plain text, with OCR for scanned pages. Drag in files or a whole folder, preview the extracted text, then copy it or save it in the format you need.</p>
+<figure><figcaption>1. Drag in PDFs or pictures, or choose files or a folder</figcaption><img src="p2d1.jpg" alt="P2D start screen" loading="lazy"></figure>
+<figure><figcaption>2. Preview the extracted text, then copy or save it</figcaption><img src="p2d2.jpg" alt="P2D showing extracted text" loading="lazy"></figure>
+<a class="btn main" href="https://github.com/kawsar-ahamed-nasim/P2D/releases/latest/download/P2D_Setup.exe" target="_blank" rel="noopener">Download for Windows</a><a class="btn" href="#apps">Back to apps</a>
+</div></section>
+<section id="apps"><h2>Apps</h2><div class="cards">
+<div class="card"><h3>Pixel Shift</h3><p>Vibe-coded image converter.</p><a href="#pixel-shift" style="margin-top:0">See how it works</a><a href="https://github.com/kawsar-ahamed-nasim/pixel-shift/releases/download/v1.0.0/PixelShift-Setup.exe" target="_blank" rel="noopener">Download for Windows</a></div>
+<div class="card"><h3>P2D</h3><p>Turns PDFs and pictures into Word, Excel or text.</p><a href="#p2d" style="margin-top:0">See how it works</a><a href="https://github.com/kawsar-ahamed-nasim/P2D/releases/latest/download/P2D_Setup.exe" target="_blank" rel="noopener">Download for Windows</a></div>
+</div></section>
+<section id="work"><h2>Projects</h2><div class="cards">
+<div class="card"><h3>FreeWorkTools</h3><p>A site of free browser-based tools.</p><a href="https://freeworktools.netlify.app" target="_blank" rel="noopener">Visit website</a></div>
+<div class="card"><h3>Windows apps</h3><p>Pixel Shift and P2D.</p><a href="#apps">See all apps</a></div>
+</div></section>
+<section id="services"><h2>Services</h2><div>
+<div class="row"><h3>Social media management</h3><p>Posting and scheduling, Facebook ads and audience messages.</p></div>
+<div class="row"><h3>Web and UI design</h3><p>Clean, responsive page layouts that are easy to read and use.</p></div>
+<div class="row"><h3>Website development</h3><p>Vibe-coded websites and small tools, built with AI from your idea.</p></div>
+<div class="row"><h3>Administrative support</h3><p>Tender documents, digital filing, document control and office coordination.</p></div>
+<div class="row"><h3>Data entry</h3><p>Database records, product cataloguing, web research and lead lists.</p></div>
+</div></section>
+<section id="experience"><h2>Experience</h2><div>
+<div class="row"><span class="muted">Oct 2026 to now</span><div><h3>Sub-Editor, Shikkha Songbad</h3><p>Edit news stories, manage social channels and ads, and answer audience messages.</p></div></div>
+<div class="row"><span class="muted">Apr to Sep 2026</span><div><h3>Administration Assistant, M/S Khan &amp; Brothers</h3><p>Handled tender filing and organised contract documents.</p></div></div>
+<div class="row"><span class="muted">Jan to Jun 2026</span><div><h3>Reverse Recruiter, Job Machine</h3><p>Found roles, sent tailored applications and tracked candidate pipelines.</p></div></div>
+<div class="row"><span class="muted">Sep 2025 to Feb 2026</span><div><h3>Business Development Executive, Otomatic Software</h3><p>Built prospect lists and ran outreach and presentations.</p></div></div>
+<div class="row"><span class="muted">Sep 2023 to Aug 2025</span><div><h3>Activation Officer, Genex Infosys</h3><p>Ran Smart Data Capture devices and fixed client PC problems.</p></div></div>
+<div class="row"><span class="muted">Apr 2022 to Aug 2023</span><div><h3>Needle Detector Operator, ESBL (Crystal Group)</h3><p>Inspected production units using needle detection equipment.</p></div></div>
+</div></section>
+<section><h2>Skills &amp; tools</h2><div class="skills">
+<div><h3>Recruitment &amp; Research</h3><ul><li>Reverse recruiting</li><li>Web research</li><li>Lead generation</li></ul></div>
+<div><h3>Administration &amp; Office Tools</h3><ul><li>Microsoft Excel</li><li>Microsoft Word</li><li>Microsoft PowerPoint</li><li>Adobe Acrobat</li><li>PDF editing</li><li>Database management</li><li>Virtual assistance</li></ul></div>
+<div><h3>Social Media &amp; Editorial</h3><ul><li>News editing</li><li>Proofreading</li><li>Content scheduling</li><li>Facebook ads</li><li>Canva</li></ul></div>
+<div><h3>AI-Assisted Development &amp; IT Support</h3><ul><li>Vibe coding</li><li>Shopify</li><li>PC assembly</li><li>Troubleshooting</li><li>System diagnostics</li></ul></div>
+</div></section>
+<section><h2>Education</h2><div>
+<div class="row"><span class="muted">Enrolled</span><div><h3>University of the People</h3><p>Associate Degree in Business Administration.</p></div></div>
+<div class="row"><span class="muted">2021</span><div><h3>Higher Secondary Certificate (HSC)</h3><p>Completed qualification.</p></div></div>
+<div class="row"><span class="muted">2019</span><div><h3>Secondary School Certificate (SSC)</h3><p>Completed qualification.</p></div></div>
+</div></section>
+<section><h2>Certification</h2><div>
+<div class="row"><span class="muted">2021</span><div><h3>Diploma in MS Office Application</h3><p>Professional training.</p></div></div>
+</div></section>
+</main>
+<footer id="contact"><div class="wrap"><h2>Let’s work together</h2><p>Open to jobs and freelance projects.</p><a class="btn main" href="https://www.linkedin.com/in/kawsar-ahamed-nasim-469b093a9/" target="_blank" rel="noopener">Message me on LinkedIn</a><a class="btn" href="https://www.upwork.com/freelancers/~01fcd6b8c7c778921d" target="_blank" rel="noopener">Hire me on Upwork</a></div></footer>
+<a class="back" href="#home" aria-label="Go back" hidden>← Back</a>
+<button class="top" type="button" aria-label="Back to top">↑</button>
+<script>
+(function(){
+var b=document.querySelector('.top');
+function check(){b.classList.toggle('show',scrollY>300);}
+addEventListener('scroll',check,{passive:true});check();
+b.addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'});});
+if('IntersectionObserver' in window){
+var seen=new IntersectionObserver(function(l){l.forEach(function(e){var c=e.target.classList;if(e.isIntersecting)c.remove('hide','up');else{c.toggle('up',e.boundingClientRect.top<0);c.add('hide');}});});
+document.querySelectorAll('.row,.card,.skills>div').forEach(function(el){el.classList.add('reveal','hide');seen.observe(el);});
+}
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var items=[].slice.call(document.querySelectorAll('.hero h1,.hero .role')).map(function(el){
+var text=el.textContent,done=document.createElement('span'),caret=document.createElement('span'),rest=document.createElement('span'),box=document.createElement('span');
+box.setAttribute('aria-hidden','true');caret.className='caret';caret.hidden=true;rest.className='rest';rest.textContent=text;box.append(done,caret,rest);
+el.setAttribute('aria-label',text);el.textContent='';el.append(box);
+return {text:text,done:done,caret:caret,rest:rest};
+});
+(function type(n){
+var it=items[n],i=0;if(!it)return;it.caret.hidden=false;
+(function step(){
+i++;it.done.textContent=it.text.slice(0,i);it.rest.textContent=it.text.slice(i);
+if(i<it.text.length)setTimeout(step,12+Math.random()*(n?10:45));
+else{it.caret.hidden=true;type(n+1);}
+})();
+})(0);
+})();
+</script>
+<script>
+(function(){
+function view(){var h=location.hash,apps=h==='#apps';document.body.classList.toggle('apps',apps);var ps=h==='#pixel-shift';document.body.classList.toggle('ps',ps);var p2=h==='#p2d';document.body.classList.toggle('p2',p2);
+if(apps||ps||p2)scrollTo(0,0);else if(h==='#home')scrollTo(0,0);else if(h.length>1){var t=document.getElementById(h.slice(1));if(t)t.scrollIntoView();}
+var back=document.querySelector('.back');back.hidden=!(apps||ps||p2);back.setAttribute('href',ps||p2?'#apps':'#home');}
+addEventListener('hashchange',view);view();
+})();
+</script>
+<div class="cursor" aria-hidden="true"></div>
+<script>
+(function(){
+var fine=matchMedia('(hover: hover) and (pointer: fine)'),calm=matchMedia('(prefers-reduced-motion: reduce)');
+var c=document.querySelector('.cursor'),root=document.documentElement,x=0,y=0,cx=0,cy=0,target=null,frame=0,last=0,shown=false;
+function off(){root.classList.remove('has-cursor');c.style.opacity=0;shown=false;cancelAnimationFrame(frame);frame=0;}
+function move(now){
+var tx=x,ty=y;
+if(target&&target.isConnected){var r=target.getBoundingClientRect();
+if(x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom&&r.width<260){tx+=Math.max(-8,Math.min(8,(r.left+r.width/2-x)*.25));ty+=Math.max(-8,Math.min(8,(r.top+r.height/2-y)*.25));}}
+var k=1-Math.pow(.78,Math.min(now-last,50)/16.7);last=now;
+cx+=(tx-cx)*k;cy+=(ty-cy)*k;
+c.style.transform='translate3d('+cx+'px,'+cy+'px,0) translate(-50%,-50%)';
+frame=Math.abs(tx-cx)+Math.abs(ty-cy)>.1?requestAnimationFrame(move):0;
+}
+function run(){if(!frame){last=performance.now();frame=requestAnimationFrame(move);}}
+function state(el){
+target=el&&el.closest?el.closest('a,button'):null;
+c.classList.toggle('link-on',!!target);
+c.classList.toggle('card-on',!target&&!!(el&&el.closest&&el.closest('.card')));
+}
+addEventListener('pointermove',function(e){
+if(e.pointerType!=='mouse'||!fine.matches||calm.matches){off();return;}
+x=e.clientX;y=e.clientY;if(!shown){cx=x;cy=y;shown=true;}
+root.classList.add('has-cursor');c.style.opacity=1;state(e.target);run();
+},{passive:true});
+addEventListener('scroll',function(){if(shown){state(document.elementFromPoint(x,y));run();}},{passive:true});
+addEventListener('pointerdown',function(){c.classList.remove('click');void c.offsetWidth;c.classList.add('press','click');});
+addEventListener('pointerup',function(){c.classList.remove('press');});
+root.addEventListener('mouseleave',off);
+addEventListener('blur',off);
+})();
+</script>
+</body>
+</html>

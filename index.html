@@ -169,6 +169,18 @@ body.p2 #p2d{display:grid}
 .social-bar a{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border:1px solid #17251F;border-radius:50%;color:#17251F;text-decoration:none;transition:transform .2s,background-color .2s,border-color .2s,color .2s}
 .social-bar a:hover,.social-bar a:focus-visible{transform:translateY(-2px);background:#244D3B;border-color:#244D3B;color:#fff}
 .social-bar svg{width:18px;height:18px;fill:currentColor}
+  /* Hero subtitle single-line balance */
+.hero .role{font-size:clamp(1.25rem,2.4vw,1.65rem);max-width:none}
+
+/* Projects band subtext */
+#work h2::after{content:"Selected web tools & desktop apps.";display:block;margin-top:8px;font:400 .95rem/1.4 "DM Sans",system-ui,sans-serif;color:var(--soft)}
+
+/* Subtle desktop margin hairlines (optional) */
+@media(min-width:1280px){
+  body::before,body::after{content:"";position:fixed;top:0;bottom:0;width:1px;background:rgba(23,37,31,.07);pointer-events:none;z-index:0}
+  body::before{left:calc(50% - 564px)}
+  body::after{right:calc(50% - 564px)}
+}
 </style>
 </head>
 <body>
@@ -230,7 +242,7 @@ body.p2 #p2d{display:grid}
 <div><h3>AI-Assisted Development &amp; IT Support</h3><ul><li>Vibe coding</li><li>Shopify</li><li>PC assembly</li><li>Troubleshooting</li><li>System diagnostics</li></ul></div>
 </div></section>
 <section><h2>Education</h2><div>
-<div class="row"><span class="muted">Enrolled</span><div><h3>University of the People Usa (online)</h3><p>Associate Degree in Business Administration.</p></div></div>
+<div class="row"><span class="muted">Enrolled</span><div><h3>University of the People, Usa (online)</h3><p>Associate Degree in Business Administration.</p></div></div>
 <div class="row"><span class="muted">2021</span><div><h3>Higher Secondary Certificate (HSC)</h3><p>Completed qualification.</p></div></div>
 <div class="row"><span class="muted">2019</span><div><h3>Secondary School Certificate (SSC)</h3><p>Completed qualification.</p></div></div>
 </div></section>
